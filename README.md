@@ -100,7 +100,8 @@ codesign --force --sign - node_modules/electrobun/bin/electrobun
 
 | Command | Description |
 | --- | --- |
-| `bun run icons` | Generate macOS icon assets from `assets/logo.svg` |
+| `bun run logo` | Draw `assets/logo.svg`, the app icon (an hourglass) |
+| `bun run icons` | Generate the macOS icon, favicon and site icons from `assets/logo.svg` |
 | `bun run start` | Build the Vite view and run Electrobun dev |
 | `bun run dev` | Run Electrobun in watch mode |
 | `bun run dev:hmr` | Run Vite HMR and Electrobun together |
@@ -119,7 +120,8 @@ codesign --force --sign - node_modules/electrobun/bin/electrobun
 ├── native/
 │   └── notify.m          # notifications with buttons (UserNotifications)
 ├── scripts/
-│   ├── build-icons.ts
+│   ├── build-logo.ts     # draws assets/logo.svg, the app icon
+│   ├── build-icons.ts    # the iconset, favicon and site icons from it
 │   └── build-native.ts   # compiles native/notify.m
 ├── src/
 │   ├── bun/

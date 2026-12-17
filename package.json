@@ -3,6 +3,7 @@
   "version": "1.5.3",
   "description": "Focus Timer — keeps your Mac awake during deep work sessions",
   "scripts": {
+    "logo": "bun run scripts/build-logo.ts",
     "icons": "bun run scripts/build-icons.ts",
     "postinstall": "bun run scripts/ensure-electrobun-cli.ts",
     "ensure-cli": "bun run scripts/ensure-electrobun-cli.ts",
